@@ -1,0 +1,45 @@
+.container {
+    text-align: center;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+.tableDetail {
+    border-collapse: collapse;
+    border: 1px solid #ccc;
+    width: 220px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.tableDetail td {
+    padding: 8px;
+    border-top: 1px solid #ccc;
+}
+
+img {
+    width: 220px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+.nome {
+    font-weight: bold;
+}
+
+.preco {
+    color: green;
+    font-size: 1.1em;
+}
+
+.produtos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
